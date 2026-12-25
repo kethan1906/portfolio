@@ -3,7 +3,8 @@ import { shadeHex } from './shade'
 
 /** Ten by ten pixel items, one shape per skill set. a is the main colour, b lighter, c darker, w wood, k outline, o pale. */
 const SHAPES: Record<SkillIcon, string> = {
-  book: '.kkkkkkk..|kaaaaaabk.|kaoooooak.|kaoccooak.|kaoooooak.|kaocccoak.|kaoooooak.|kaaaaaabk.|kcccccock.|.kkkkkkkk.',
+  wand: '.......kk.|......kbak|.....kbak.|....kbak..|...kbak...|..kbak....|.kwak.....|kwwk......|kwk.......|.k........',
+  chest: '..........|.kkkkkkkk.|kabbbbbbak|kaaaaaaack|kkkkookkkk|kaakookack|kaaakkaack|kaaaaaaack|kcccccccck|.kkkkkkkk.',
   gear: '...kkkk...|.kkkbbkkk.|.kabaaaak.|kkaakkaakk|kaakookabk|kaakookaak|kkaakkaakk|.kaaaaack.|.kkkcckkk.|...kkkk...',
   database: '..kkkkkk..|.kbbbbbak.|kabbbbaack|kcaaaaacck|kakkkkkkak|kbaaaaaack|kakkkkkkak|kbaaaaaack|.kaaaacck.|..kkkkkk..',
   crystal: '....kk....|...kbbk...|..kbbaak..|.kbbaaack.|kbbaaaacck|kaaaaacccK|.kaaaack..|..kaack...|...kck....|....k.....',

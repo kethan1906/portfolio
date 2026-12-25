@@ -43,8 +43,8 @@ export type Achievement = {
   photo?: { src: string; alt: string }
 }
 
-export type SkillIcon = 'book' | 'gear' | 'database' | 'crystal'
-export type Skill = { name: string; /** One line on how you used it. */ note: string; /** Project slugs that prove it. */ seenIn: string[] }
+export type SkillIcon = 'wand' | 'gear' | 'chest' | 'database' | 'crystal'
+export type Skill = { name: string; /** One line on how you used it. */ note: string; /** Project slugs that show it. Leave empty if none. */ seenIn: string[] }
 export type SkillSet = { name: string; icon: SkillIcon; color: string; skills: Skill[] }
 
 export type Experience = { organization: string; title: string; period: string; responsibilities: string[]; technologies: string[]; outcomes: string[] }
