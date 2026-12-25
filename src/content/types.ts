@@ -43,8 +43,8 @@ export type Achievement = {
   photo?: { src: string; alt: string }
 }
 
-export type SkillLevel = 'demonstrated' | 'working' | 'learning'
-export type SkillGroup = 'Languages' | 'Frontend' | 'Backend' | 'Databases' | 'Data and analytics' | 'Machine learning and AI' | 'Tools and cloud' | 'Testing' | 'Foundations'
-export type Skill = { name: string; group: SkillGroup; level: SkillLevel; color: string; /** Project slugs that show it. */ seenIn?: string[]; note?: string }
+export type SkillIcon = 'book' | 'gear' | 'database' | 'crystal'
+export type Skill = { name: string; /** One line on how you used it. */ note: string; /** Project slugs that prove it. */ seenIn: string[] }
+export type SkillSet = { name: string; icon: SkillIcon; color: string; skills: Skill[] }
 
 export type Experience = { organization: string; title: string; period: string; responsibilities: string[]; technologies: string[]; outcomes: string[] }

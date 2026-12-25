@@ -1,55 +1,48 @@
-import type { Skill } from './types'
+import type { SkillSet } from './types'
 
 /**
- * demonstrated: visible in a repository you can open.
- * working: used in a smaller part of a project.
- * learning: being studied now, with no project to show yet.
- * Move a skill by changing its level. Leave out anything you could not explain in an interview.
+ * Four sets of four, strongest first. Keep it that way: to add a skill, replace a weaker one.
+ * Only list skills that a project proves and that you can explain in an interview.
+ * Tools that are taken for granted (Git, HTML, deployment) stay out. Each project lists its full stack.
  */
-export const skills: Skill[] = [
-  { name: 'Python', group: 'Languages', level: 'demonstrated', color: '#4b8bbe', seenIn: ['fraudlens', 'edupilot-ai', 'tripzy', 'certificate-generator'] },
-  { name: 'Java', group: 'Languages', level: 'demonstrated', color: '#e8792f', seenIn: ['ems'] },
-  { name: 'JavaScript', group: 'Languages', level: 'demonstrated', color: '#f7c544', seenIn: ['tripzy', 'fraudlens', 'edupilot-ai'] },
-  { name: 'TypeScript', group: 'Languages', level: 'demonstrated', color: '#3f7fd0', seenIn: ['btr-bites'] },
-  { name: 'SQL', group: 'Languages', level: 'demonstrated', color: '#9aa3ad', seenIn: ['fraudlens', 'btr-bites'] },
-  { name: 'HTML and CSS', group: 'Frontend', level: 'demonstrated', color: '#e8622f', seenIn: ['fraudlens', 'edupilot-ai'] },
-  { name: 'React', group: 'Frontend', level: 'demonstrated', color: '#57c8e8', seenIn: ['tripzy', 'btr-bites'] },
-  { name: 'Tailwind CSS', group: 'Frontend', level: 'demonstrated', color: '#3fb6c8', seenIn: ['tripzy', 'btr-bites'] },
-  { name: 'Flask', group: 'Backend', level: 'demonstrated', color: '#c9ced6', seenIn: ['fraudlens', 'edupilot-ai'] },
-  { name: 'FastAPI', group: 'Backend', level: 'demonstrated', color: '#3fb69a', seenIn: ['certificate-generator', 'tripzy'] },
-  { name: 'Spring Boot', group: 'Backend', level: 'demonstrated', color: '#6fae46', seenIn: ['ems'] },
-  { name: 'Node.js, Express', group: 'Backend', level: 'demonstrated', color: '#7dba50', seenIn: ['tripzy', 'btr-bites'] },
-  { name: 'REST APIs', group: 'Backend', level: 'demonstrated', color: '#e8792f', seenIn: ['fraudlens', 'edupilot-ai', 'ems', 'tripzy', 'btr-bites', 'certificate-generator'] },
-  { name: 'Authentication', group: 'Backend', level: 'demonstrated', color: '#f7c544', seenIn: ['fraudlens', 'tripzy', 'btr-bites'], note: 'API keys, JWT and session cookies' },
-  { name: 'SQLite', group: 'Databases', level: 'demonstrated', color: '#58a9cc', seenIn: ['fraudlens', 'btr-bites', 'certificate-generator'] },
-  { name: 'MySQL', group: 'Databases', level: 'demonstrated', color: '#e8952f', seenIn: ['ems'] },
-  { name: 'MongoDB', group: 'Databases', level: 'demonstrated', color: '#5fae4c', seenIn: ['edupilot-ai', 'tripzy'] },
-  { name: 'Vector search', group: 'Databases', level: 'demonstrated', color: '#57d0c0', seenIn: ['edupilot-ai'], note: 'MongoDB Atlas Vector Search' },
-  { name: 'pandas', group: 'Data and analytics', level: 'demonstrated', color: '#8c7bd0', seenIn: ['fraudlens', 'tripzy'] },
-  { name: 'NumPy', group: 'Data and analytics', level: 'demonstrated', color: '#4b8bbe', seenIn: ['fraudlens', 'tripzy'] },
-  { name: 'Data cleaning', group: 'Data and analytics', level: 'demonstrated', color: '#c9ced6', seenIn: ['fraudlens'] },
-  { name: 'scikit-learn', group: 'Machine learning and AI', level: 'demonstrated', color: '#f0913c', seenIn: ['fraudlens', 'tripzy'] },
-  { name: 'Model evaluation', group: 'Machine learning and AI', level: 'demonstrated', color: '#f7c544', seenIn: ['fraudlens'], note: 'Time-based splits, precision and recall, model comparison' },
-  { name: 'RAG', group: 'Machine learning and AI', level: 'demonstrated', color: '#57d0c0', seenIn: ['edupilot-ai'], note: 'Retrieval-augmented generation' },
-  { name: 'LLM integration', group: 'Machine learning and AI', level: 'demonstrated', color: '#e06a5a', seenIn: ['edupilot-ai'], note: 'Mistral, and Groq in the live demo' },
-  { name: 'Embeddings', group: 'Machine learning and AI', level: 'demonstrated', color: '#8c7bd0', seenIn: ['edupilot-ai'] },
-  { name: 'Git and GitHub', group: 'Tools and cloud', level: 'demonstrated', color: '#e8622f', seenIn: ['fraudlens', 'edupilot-ai', 'ems', 'tripzy', 'btr-bites', 'certificate-generator'] },
-  { name: 'Deploying on Render', group: 'Tools and cloud', level: 'demonstrated', color: '#57d0c0', seenIn: ['fraudlens', 'edupilot-ai'] },
-  { name: 'pytest', group: 'Testing', level: 'demonstrated', color: '#58a9cc', seenIn: ['fraudlens', 'edupilot-ai', 'certificate-generator'] },
-  { name: 'JUnit and Mockito', group: 'Testing', level: 'demonstrated', color: '#c8503a', seenIn: ['ems'] },
-
-  { name: 'Docker Compose', group: 'Tools and cloud', level: 'working', color: '#3f8fd0', seenIn: ['tripzy'] },
-  { name: 'Vitest', group: 'Testing', level: 'working', color: '#6fae46', seenIn: ['btr-bites', 'tripzy'] },
-  { name: 'Framer Motion', group: 'Frontend', level: 'working', color: '#c86fc0', seenIn: ['btr-bites'] },
-  { name: 'SQLAlchemy', group: 'Databases', level: 'working', color: '#c8503a', seenIn: ['certificate-generator'] },
-  { name: 'Hibernate caching', group: 'Backend', level: 'working', color: '#b0986a', seenIn: ['ems'] },
-
-  { name: 'Tableau', group: 'Data and analytics', level: 'working', color: '#e8622f', note: 'Completed a 59-hour Tableau Data Analyst course' },
-
-  // Currently working on: AI engineering. Keep this list short.
-  { name: 'LangChain', group: 'Machine learning and AI', level: 'learning', color: '#6fae46' },
-  { name: 'AI agents', group: 'Machine learning and AI', level: 'learning', color: '#f7c544' },
-  { name: 'LangGraph', group: 'Machine learning and AI', level: 'learning', color: '#57d0c0' },
-  { name: 'Advanced RAG', group: 'Machine learning and AI', level: 'learning', color: '#8c7bd0' },
-  { name: 'AI deployment', group: 'Tools and cloud', level: 'learning', color: '#58a9cc' },
+export const skillSets: SkillSet[] = [
+  {
+    name: 'AI and machine learning', icon: 'crystal', color: '#57d0c0',
+    skills: [
+      { name: 'RAG systems', note: 'Answers built only from retrieved passages, each cited with its file and page.', seenIn: ['edupilot-ai'] },
+      { name: 'LLM integration', note: 'Grounded prompts with Mistral and Groq, and no model call when nothing is retrieved.', seenIn: ['edupilot-ai'] },
+      { name: 'Vector search', note: 'Sentence embeddings searched by cosine similarity in MongoDB Atlas.', seenIn: ['edupilot-ai'] },
+      { name: 'scikit-learn', note: 'Models for heavily imbalanced data, compared on time-based splits.', seenIn: ['fraudlens', 'tripzy'] },
+    ],
+  },
+  {
+    name: 'Backend engineering', icon: 'gear', color: '#f0913c',
+    skills: [
+      { name: 'Spring Boot', note: 'Layered REST API with validation, JPA, second-level caching and async reads.', seenIn: ['ems'] },
+      { name: 'FastAPI', note: 'Bulk jobs that run in the background and report a result for each record.', seenIn: ['certificate-generator', 'tripzy'] },
+      { name: 'Flask', note: 'REST services with API keys, login and a machine learning model behind them.', seenIn: ['fraudlens', 'edupilot-ai'] },
+      { name: 'Node.js', note: 'Express APIs with JWT and session authentication.', seenIn: ['tripzy', 'btr-bites'] },
+    ],
+  },
+  {
+    name: 'Languages', icon: 'book', color: '#6aa5e8',
+    skills: [
+      { name: 'Python', note: 'Main language for APIs, data and machine learning.', seenIn: ['fraudlens', 'edupilot-ai', 'certificate-generator', 'tripzy'] },
+      { name: 'Java', note: 'Java 17 with Spring Boot, tested with JUnit 5 and Mockito.', seenIn: ['ems'] },
+      { name: 'TypeScript', note: 'A quiz app with a React interface and an Express API.', seenIn: ['btr-bites'] },
+      { name: 'SQL', note: 'Relational storage and queries behind transactions, quizzes and leaderboards.', seenIn: ['fraudlens', 'btr-bites'] },
+    ],
+  },
+  {
+    name: 'Web and data', icon: 'database', color: '#b79cf0',
+    skills: [
+      { name: 'React', note: 'Complete interfaces, from trip planning with maps to gamified quizzes.', seenIn: ['tripzy', 'btr-bites'] },
+      { name: 'MongoDB', note: 'Application data and vector embeddings.', seenIn: ['tripzy', 'edupilot-ai'] },
+      { name: 'MySQL', note: 'Relational storage through Spring Data JPA and Hibernate.', seenIn: ['ems'] },
+      { name: 'pandas', note: 'Preparing 6.3 million transactions for model training.', seenIn: ['fraudlens', 'tripzy'] },
+    ],
+  },
 ]
+
+/** Being studied now. Shown as one line of text, never as a proven skill. */
+export const learning = ['LangChain', 'LangGraph', 'AI agents']

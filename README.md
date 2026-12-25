@@ -24,7 +24,7 @@ Every word on the site lives in `src/content`. You do not need to touch a compon
 | Name, introduction, links, email, coding profiles | `src/content/profile.ts` |
 | Projects | `src/content/projects.ts` |
 | Hackathons, certificates, awards | `src/content/achievements.ts` |
-| Skills and their level | `src/content/skills.ts` |
+| Core skills and what is being learned | `src/content/skills.ts` |
 | Internships and jobs | `src/content/experience.ts` |
 
 `npm run dev` shows changes as you save. `npm run build` stops with a clear message if a field is missing.
