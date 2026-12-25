@@ -71,8 +71,13 @@ export function Hero() {
           onKeyDown={(e) => press(e, true)} onKeyUp={(e) => press(e, false)}
           onBlur={() => ['up', 'down', 'left', 'right'].forEach((k) => world.current?.key(k, false))}
         >
-          {state === 'failed' && <img src={asset(night ? 'images/world-night.webp' : 'images/world-day.webp')} alt="A floating block island with a house, a library, a hall, a workshop, a camp and a portal" className="h-full w-full object-cover object-right" />}
-          {areas.map((a) => (
+{/* Without 3D graphics: a still picture beside the text. The bar at the bottom reaches every place */}
+          {state === 'failed' && (
+            <div className="flex h-full flex-col justify-end gap-4 px-4 pb-6 min-[1000px]:absolute min-[1000px]:inset-y-0 min-[1000px]:right-4 min-[1000px]:left-[max(400px,calc(50%-250px))] min-[1000px]:justify-center min-[1000px]:px-0 min-[1000px]:pt-24">
+              <img src={asset(night ? 'images/world-night.webp' : 'images/world-day.webp')} alt="A floating block island with a house, a library, a hall, a workshop, a camp and a portal" className="min-h-0 w-full flex-1 object-contain min-[1000px]:max-h-[62vh]" />
+            </div>
+          )}
+          {state !== 'failed' && areas.map((a) => (
             <div key={a.id} className="tag" ref={(el) => { if (el) labels.current[a.id] = el }}>
               <button className="slab" aria-pressed={heading === a.id} onClick={() => visit(a.id)}>{a.place}</button>
             </div>
