@@ -5,6 +5,7 @@ import { profile } from '../content/profile'
 import { skillSets } from '../content/skills'
 import { asset } from '../lib'
 import { Lightbox } from './Lightbox'
+import { TechList } from './TechList'
 
 export function About() {
   const [open, setOpen] = useState<number | null>(null)
@@ -18,7 +19,7 @@ export function About() {
           {skillSets.map((s) => (
             <div key={s.name}>
               <dt>{s.name}</dt>
-              <dd><ul>{s.skills.map((k) => <li key={k.name}><img src={asset(k.icon)} width={32} height={32} alt="" loading="lazy" />{k.name}</li>)}</ul></dd>
+              <dd><TechList items={s.skills} /></dd>
             </div>
           ))}
         </dl>

@@ -4,14 +4,13 @@ export const profile = {
   headline: 'I build backend systems, machine learning pipelines and AI apps you can open and try.',
   degree: 'B.Tech, Data Science',
   college: 'VNR Vignana Jyothi Institute of Engineering and Technology (VNR VJIET)',
-  /** The short lines beside the introduction at the top of the page. */
-  summary: 'B.Tech in Data Science at VNR VJIET. First prize at Hackfiniti 2025. Oracle Certified AI Foundations Associate.',
+  /** The short line beside the introduction at the top of the page. */
+  summary: 'B.Tech in Data Science',
   /** The About section. The first paragraph is shown larger. */
   about: [
-    "I'm Mallavajjala Srinikethan. My B.Tech is in Data Science at VNR VJIET, and most of what I build sits between data and software.",
-    'My projects usually have a model or a database at the back, an API in the middle and a page anyone can open. So far that has been a traffic predictor, a fraud detector, a research assistant, a trip planner, a quiz app and two backend APIs.',
-    'I like software that can explain itself. TrafficIQ says why a route won, FraudLens gives a reason for every alert, and EduPilot AI shows the page an answer came from.',
-    "Right now I'm working towards becoming an AI engineer, building with language models, retrieval and agents.",
+    "I'm Mallavajjala Srinikethan, from the B.Tech Data Science programme at VNR VJIET. I build backend systems and machine learning applications.",
+    'My work covers the full path of a product: data modelling, REST APIs, machine learning and the interface people use. I focus on clear architecture, tested code and results that can be explained.',
+    'I am currently specialising in AI engineering, with a focus on large language models, retrieval-augmented generation and agents.',
   ],
   links: {
     github: 'https://github.com/kethan1906',

@@ -2,7 +2,7 @@
 
 Live at <https://srinikethan.onrender.com>.
 
-Every project has its own colour. Its block on the front page grows into a full page with the problem, how it works, what was hard and what it cannot do yet.
+Every project has its own colour. Its block on the front page grows into a full page with what it does, why it helps, what it is built with and what comes next.
 
 Built with React, TypeScript, plain CSS and Vite.
 
@@ -26,7 +26,7 @@ Every word on the site lives in `src/content`.
 | Name, introduction, links, email | `src/content/profile.ts` |
 | Projects and their colours | `src/content/projects.ts` |
 | The hackathon win and certificates | `src/content/achievements.ts` |
-| Skills | `src/content/skills.ts`, icons in `public/images/skills` |
+| Skills | `src/content/skills.ts`, logos in `src/content/tech.ts` |
 | Internships and jobs | `src/content/experience.ts` |
 
 The experience section appears once it has an entry. `npm run build` stops with a clear message if a field is missing.
@@ -37,9 +37,7 @@ The experience section appears once it has an entry. `npm run build` stops with 
 2. Copy an entry in `projects.ts` and change the `slug`. Its link becomes `#project-my-project`.
 3. Choose a `color`, set `ink` to `light` or `dark` so the text is easy to read on it, and pick a `size`: `full`, `half` or `third` of a row.
 
-Write what you did yourself in `contribution`, and the project page gains a "My part" section.
-
-Most skill icons come from [Devicon](https://devicon.dev) (MIT licence).
+Logos come from [Devicon](https://devicon.dev) (MIT) and [Simple Icons](https://simpleicons.org) (CC0).
 
 ## Deploy
 

@@ -2,9 +2,8 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { projects } from '../content/projects'
 import { asset } from '../lib'
 import { Lightbox } from './Lightbox'
+import { TechList } from './TechList'
 import { paint } from './Work'
-
-const List = ({ items }: { items: string[] }) => <ul className="lines">{items.map((i) => <li key={i}>{i}</li>)}</ul>
 
 export function ProjectPage({ slug, onClose }: { slug: string; onClose: () => void }) {
   const p = projects.find((q) => q.slug === slug)
@@ -30,7 +29,6 @@ export function ProjectPage({ slug, onClose }: { slug: string; onClose: () => vo
         <div className="project-intro">
           <p className="card-line">{p.line}</p>
           <div>
-            {p.fact && <p>{p.fact}</p>}
             <p className="links">
               {p.live && <a href={p.live.url} target="_blank" rel="noreferrer">Live demo</a>}
               <a href={p.repo} target="_blank" rel="noreferrer">Code</a>
@@ -49,25 +47,11 @@ export function ProjectPage({ slug, onClose }: { slug: string; onClose: () => vo
           </ul>
         )}
         <div className="pair">
-          <section><h3>The problem</h3><p>{p.problem}</p></section>
-          <section><h3>The goal</h3><p>{p.objective}</p></section>
+          <section><h3>What it does</h3><p>{p.what}</p></section>
+          <section><h3>Why it helps</h3><p>{p.why}</p></section>
         </div>
-        <section>
-          <h3>How it works</h3>
-          <p className="prose">{p.description}</p>
-          <ol className="steps">{p.architecture.map((a, i) => <li key={a}><span>{i + 1}</span>{a}</li>)}</ol>
-          <p className="prose"><strong>Built with</strong> {p.stack.join(', ')}</p>
-        </section>
-        <div className="pair">
-          <section><h3>What it does</h3><List items={p.features} /></section>
-          <section><h3>Under the hood</h3><List items={p.details} /></section>
-        </div>
-        <section>
-          <h3>What was hard</h3>
-          <dl className="hard">{p.challenges.map((c) => <div key={c.title}><dt>{c.title}</dt><dd>{c.text}</dd></div>)}</dl>
-        </section>
-        {p.contribution && <section><h3>My part</h3><p className="prose">{p.contribution}</p></section>}
-        {p.limits && <section><h3>What it cannot do yet</h3><List items={p.limits} /></section>}
+        <section><h3>Built with</h3><TechList items={p.stack} /></section>
+        <section><h3>What's next</h3><ul className="lines">{p.next.map((n) => <li key={n}>{n}</li>)}</ul></section>
       </div>
       <a className="next" href={`#project-${next.slug}`} style={paint(next)}><span>Next project</span>{next.name}</a>
       {shot !== null && <Lightbox items={p.shots.map((s) => ({ src: s.src, alt: s.caption, caption: s.caption }))} index={shot} onIndex={setShot} onClose={() => setShot(null)} />}
