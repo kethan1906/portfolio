@@ -1,23 +1,42 @@
+import { useState } from 'react'
+import { certificates, win } from '../content/achievements'
+import { experience } from '../content/experience'
 import { profile } from '../content/profile'
+import { skillSets } from '../content/skills'
 import { asset } from '../lib'
+import { Lightbox } from './Lightbox'
 
 export function About() {
+  const [open, setOpen] = useState<number | null>(null)
   return (
-    <section id="about" className="bg-grass">
-      <div className="wrap grid items-end gap-x-14 gap-y-8 pt-14 sm:pt-20 md:grid-cols-[minmax(0,1fr)_minmax(0,300px)] lg:grid-cols-[minmax(0,1fr)_minmax(0,360px)]">
-        <div className="pb-4 md:pb-20">
-          <h2>Hello, I’m Srinikethan</h2>
-          <div className="mt-7 max-w-[64ch] space-y-4">
-            {profile.about.map((p) => <p key={p.slice(0, 20)}>{p}</p>)}
-          </div>
-          <dl className="mt-9 grid gap-x-10 gap-y-5 sm:grid-cols-2">
-            {[['Full name', profile.fullName], ['Studying', profile.degree], ['College', profile.college], ['Interested in', profile.interests.join(', ')]].map(([k, v]) => (
-              <div key={k}><dt className="font-pixel text-2xl leading-tight text-gold">{k}</dt><dd className="leading-snug">{v}</dd></div>
-            ))}
-          </dl>
-        </div>
-        <img src={asset('images/builds/explorer.webp')} width={720} height={960} loading="lazy" alt="Block character in an orange top and headphones, waving" className="mx-auto w-[min(230px,60vw)] md:w-full" />
+    <section id="about" className="about">
+      <img className="photo" src={asset(win.photo.src)} width={win.photo.width} height={win.photo.height} alt={win.photo.alt} loading="lazy" />
+      <div>
+        <h2>{win.title}</h2>
+        {profile.about.map((t) => <p key={t} className="prose">{t}</p>)}
       </div>
+      {experience.length > 0 && (
+        <div className="wide">
+          <h3>Experience</h3>
+          {experience.map((e) => <div key={e.organization + e.period} className="job"><p><strong>{e.title}, {e.organization}</strong><br />{e.period}</p><ul>{e.points.map((x) => <li key={x}>{x}</li>)}</ul></div>)}
+        </div>
+      )}
+      <div>
+        <h3>Certificates</h3>
+        <ul className="certificates">
+          {certificates.map((c, i) => (
+            <li key={c.title}><button onClick={() => setOpen(i)}>
+              <img src={asset(c.src)} alt="" loading="lazy" />
+              <span><strong>{c.title}</strong><span>{c.organization}, {c.date}</span></span>
+            </button></li>
+          ))}
+        </ul>
+      </div>
+      <div>
+        <h3>Skills</h3>
+        <dl className="skills">{skillSets.map((s) => <div key={s.name}><dt>{s.name}</dt><dd>{s.skills.join(', ')}</dd></div>)}</dl>
+      </div>
+      {open !== null && <Lightbox items={certificates.map((c) => ({ src: c.src, alt: c.alt, caption: c.title }))} index={open} onIndex={setOpen} onClose={() => setOpen(null)} />}
     </section>
   )
 }
