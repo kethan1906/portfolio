@@ -8,9 +8,10 @@ export const profile = {
   summary: 'B.Tech in Data Science',
   /** The About section. The first paragraph is shown larger. */
   about: [
-    "I'm Mallavajjala Srinikethan, from the B.Tech Data Science programme at VNR VJIET. I build backend systems and machine learning applications.",
-    'My work covers the full path of a product: data modelling, REST APIs, machine learning and the interface people use. I focus on clear architecture, tested code and results that can be explained.',
-    'I am currently specialising in AI engineering, with a focus on large language models, retrieval-augmented generation and agents.',
+    "I'm Mallavajjala Srinikethan, a B.Tech Data Science student at VNR VJIET, passionate about building intelligent systems and scalable software solutions.",
+    'I work at the intersection of backend engineering, machine learning, and AI, transforming ideas into practical applications. From designing robust data models and RESTful APIs to developing machine learning pipelines and intuitive user interfaces, I enjoy engineering products end to end.',
+    "Currently, I'm diving deeper into AI Engineering and Agentic AI, exploring how intelligent, autonomous systems can reason, adapt, collaborate, and solve complex real-world problems.",
+    "I believe great engineering goes beyond making things work — it's about building systems that are scalable, reliable, and designed to make an impact.",
   ],
   links: {
     github: 'https://github.com/kethan1906',
