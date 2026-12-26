@@ -8,7 +8,7 @@ export const profile = {
   summary: 'B.Tech in Data Science',
   /** The About section. The first paragraph is shown larger. */
   about: [
-    "I'm Mallavajjala Srinikethan, a B.Tech Data Science student at VNR VJIET, passionate about building intelligent systems and scalable software solutions.",
+    "I'm Mallavajjala Srinikethan, from B.Tech Data Science at VNR VJIET, passionate about building intelligent systems and scalable software solutions.",
     'I work at the intersection of backend engineering, machine learning, and AI, transforming ideas into practical applications. From designing robust data models and RESTful APIs to developing machine learning pipelines and intuitive user interfaces, I enjoy engineering products end to end.',
     "Currently, I'm diving deeper into AI Engineering and Agentic AI, exploring how intelligent, autonomous systems can reason, adapt, collaborate, and solve complex real-world problems.",
     "I believe great engineering goes beyond making things work — it's about building systems that are scalable, reliable, and designed to make an impact.",

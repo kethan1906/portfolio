@@ -58,24 +58,30 @@ h1 { margin: 28px 0 0 -0.05em; font-size: 20.6cqw; font-weight: 800; line-height
 @media (max-width: 1280px) { .card .tech { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* About */
-.about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(56px, 6vw, 96px) clamp(32px, 5vw, 72px); padding: clamp(72px, 8vw, 120px) var(--page); }
-.about h2 { font-size: clamp(36px, 4.6vw, 68px); line-height: 1; margin-bottom: 22px; }
-.bio p + p { margin-top: 18px; }
-.bio p:first-child { font-size: clamp(23px, 2.1vw, 30px); line-height: 1.28; letter-spacing: -0.015em; font-weight: 500; }
-.win { align-self: center; }
+.about { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap); padding: var(--gap) var(--gap) clamp(64px, 7vw, 104px); }
 .about h3 { margin-bottom: 18px; }
-.photo { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 14px; }
+.panel { min-width: 0; border-radius: 14px; background: var(--color); color: var(--ink, var(--black)); padding: clamp(32px, 4.4vw, 68px) var(--pad); }
+.bio-panel { --color: #22304a; --ink: #fff; }
+.bio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 3.4vw, 52px) clamp(24px, 3vw, 48px); margin-top: clamp(24px, 2.6vw, 40px); }
+.bio p:first-child { grid-column: 1 / -1; max-width: 30em; font-size: clamp(23px, 2.7vw, 40px); line-height: 1.24; letter-spacing: -0.02em; font-weight: 500; text-wrap: balance; }
+.skills-panel { --color: #fff; display: grid; grid-template-columns: 1fr 3fr; gap: 24px 48px; }
+.skills > div { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 14px 24px; padding: 22px 0; border-top: 1px solid #c9ccd2; }
+.skills > div:first-child { padding-top: 8px; border-top: 0; }
+.skills > div:last-child { padding-bottom: 0; }
+.skills dt { font-weight: 700; line-height: 32px; }
+.win { --color: #ffe66b; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px clamp(32px, 4.4vw, 68px); align-items: center; padding: var(--pad); }
+.win > img { width: 100%; border-radius: 10px; }
+.win .card-line { margin-top: 20px; }
+.about .wide { padding: clamp(40px, 5vw, 72px) calc(var(--page) - var(--gap)) 0; }
 .wide { grid-column: 1 / -1; }
 .job { display: grid; grid-template-columns: 1fr 2fr; gap: 12px 32px; padding: 16px 0; border-top: 2px solid; }
 /* Three across on a wide screen. */
 .certificates { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 0 32px; }
-.certificates li, .skills > div { border-top: 2px solid var(--black); }
+.certificates li { border-top: 2px solid var(--black); }
 .certificates button { display: flex; align-items: center; gap: 20px; width: 100%; padding: 14px 0; }
 .certificates button:hover strong { text-decoration: underline; text-underline-offset: 0.16em; }
 .certificates img { flex: none; width: 92px; height: 66px; object-fit: cover; border: 1px solid #c9ccd2; border-radius: 4px; }
 .certificates strong, .certificates span span { display: block; line-height: 1.35; }
-.skills > div { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 12px 24px; padding: 20px 0; }
-.skills dt { font-weight: 700; line-height: 32px; }
 /* Technologies with their logos */
 .tech { display: grid; grid-template-columns: repeat(auto-fill, minmax(158px, 1fr)); gap: 18px 16px; }
 .tech li { display: flex; align-items: center; gap: 12px; font-weight: 500; line-height: 1.2; }
@@ -141,9 +147,8 @@ dialog { border: 0; padding: 0; margin: 0; max-width: none; max-height: none; wi
   .card.full > img { width: calc(100% - var(--pad)); flex: none; margin: 0 0 0 var(--pad); }
   #card-certificate-generator > img { width: calc(100% - 2 * var(--pad)); margin: 0 var(--pad) var(--pad); }
   .card-line { font-size: 19px; }
-  .about, .pair, .project-intro, .job { grid-template-columns: minmax(0, 1fr); }
-  .bio { margin-top: -44px; }
-  .skills > div { grid-template-columns: minmax(0, 1fr); }
+  .bio { gap: 18px; }
+  .bio, .skills-panel, .skills > div, .win, .pair, .project-intro, .job { grid-template-columns: minmax(0, 1fr); }
   .tech { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .card > img { transition: none; } .card:hover > img { transform: none; } }
