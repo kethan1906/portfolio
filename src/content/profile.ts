@@ -2,7 +2,7 @@ export const profile = {
   name: 'Srinikethan',
   headline: 'I build backend systems, machine learning pipelines and AI apps you can open and try.',
   degree: 'B.Tech, Data Science',
-  /** The short line beside the introduction at the top of the page. */
+  /** The short line under the introduction at the top of the page. */
   summary: 'B.Tech in Data Science',
   /** The About section. The first paragraph is shown larger. */
   about: [
