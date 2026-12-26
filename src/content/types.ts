@@ -33,5 +33,5 @@ export type Project = {
 }
 
 export type Certificate = { title: string; organization: string; date: string; src: string; alt: string }
-export type SkillSet = { name: string; skills: string[] }
+export type SkillSet = { name: string; skills: { name: string; icon: string }[] }
 export type Experience = { organization: string; title: string; period: string; points: string[] }

@@ -5,6 +5,7 @@ const file = (name: string) => `images/achievements/${name}.webp`
 /** The win shown beside the photo. */
 export const win = {
   title: 'Our team won a 24\u2011hour hackathon',
+  text: 'First prize at Hackfiniti 2025, a national-level event at B V Raju Institute of Technology.',
   photo: { src: file('hackfiniti-stage'), width: 739, height: 490, alt: 'The winning team on stage at Hackfiniti, receiving the prize envelope and holding the certificate' },
 }
 

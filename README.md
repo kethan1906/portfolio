@@ -26,7 +26,7 @@ Every word on the site lives in `src/content`.
 | Name, introduction, links, email | `src/content/profile.ts` |
 | Projects and their colours | `src/content/projects.ts` |
 | The hackathon win and certificates | `src/content/achievements.ts` |
-| Skills | `src/content/skills.ts` |
+| Skills | `src/content/skills.ts`, icons in `public/images/skills` |
 | Internships and jobs | `src/content/experience.ts` |
 
 The experience section appears once it has an entry. `npm run build` stops with a clear message if a field is missing.
@@ -38,6 +38,8 @@ The experience section appears once it has an entry. `npm run build` stops with 
 3. Choose a `color`, set `ink` to `light` or `dark` so the text is easy to read on it, and pick a `size`: `full`, `half` or `third` of a row.
 
 Write what you did yourself in `contribution`, and the project page gains a "My part" section.
+
+Most skill icons come from [Devicon](https://devicon.dev) (MIT licence).
 
 ## Deploy
 
