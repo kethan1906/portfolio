@@ -1,11 +1,9 @@
 export const profile = {
   name: 'Srinikethan',
   fullName: 'Mallavajjala Srinikethan',
-  role: 'Software developer',
   headline: 'I build backend systems, machine learning pipelines and AI apps you can open and try.',
   degree: 'B.Tech, Data Science',
   college: 'VNR Vignana Jyothi Institute of Engineering and Technology (VNR VJIET)',
-  location: 'Hyderabad',
   /** The short lines beside the introduction at the top of the page. */
   summary: 'B.Tech in Data Science at VNR VJIET. First prize at Hackfiniti 2025. Oracle Certified AI Foundations Associate.',
   about: [
