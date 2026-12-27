@@ -99,7 +99,7 @@ export const projects: Project[] = [
     why: 'Formulas are easier to remember once you have used them. Holding a velocity or neutralising an acid in a game shows what the equation means.',
     stack: ['TypeScript', 'React.js', 'Three.js', 'WebGL', 'Tailwind CSS', 'Framer Motion', 'TanStack Query', 'Vite', 'Node.js', 'Express.js', 'Zod', 'SQLite', 'Vitest', 'Render'],
     next: [
-      'Multiplayer, and many more games and chapters',
+      'Many more games and chapters, and multiplayer so friends can play together',
     ],
     repo: 'https://github.com/kethan1906/gamified-learning',
     live: { url: 'https://jeeverse-kethan.onrender.com', note: WAKE },
