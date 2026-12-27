@@ -111,6 +111,7 @@ export const projects: Project[] = [
     color: '#e8522e',
     ink: 'dark',
     size: 'half',
+    cover: { src: 'images/projects/ems/dashboard-concept.webp', width: 1440, height: 900, alt: 'Concept design of an employee dashboard with sample records, totals and a salary chart' },
     what: 'Applications can add, update, delete and search employees through one API. Every record is checked before it is saved, and frequent requests are answered from a cache.',
     why: 'Spreadsheets are hard to validate and share. One API keeps employee data correct and available to every system that needs it.',
     stack: ['Java', 'Spring Boot', 'Hibernate', 'MySQL', 'Maven', 'JUnit'],
@@ -120,7 +121,7 @@ export const projects: Project[] = [
       'A web dashboard on top of the API',
     ],
     repo: 'https://github.com/kethan1906/EMS',
-    shots: [],
+    shots: [shot('ems', 'dashboard-concept', 'Concept of the planned web dashboard, with sample data')],
   },
   {
     slug: 'certificate-generator',
