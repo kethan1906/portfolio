@@ -94,7 +94,7 @@ export const projects: Project[] = [
     color: '#123c3f',
     ink: 'light',
     size: 'half',
-    cover: { src: 'images/projects/jeeverse/card.webp', width: 1440, height: 900, alt: 'JEEVERSE game lobby with a red sports car on a lit platform' },
+    cover: { src: 'images/projects/jeeverse/card.webp', width: 1440, height: 900, alt: 'JEEVERSE game lobby with a sky-blue sports coupe on a lit platform' },
     what: 'Students race a car, cross rivers in a motorboat and run experiments in a 3D lab. To win a mission they first work out the physics or chemistry, then see graphs of what they did beside the ideal. Chapter quizzes and NEET papers are built in.',
     why: 'Formulas are easier to remember once you have used them. Holding a velocity or neutralising an acid in a game shows what the equation means.',
     stack: ['TypeScript', 'React.js', 'Three.js', 'WebGL', 'Tailwind CSS', 'Framer Motion', 'TanStack Query', 'Vite', 'Node.js', 'Express.js', 'Zod', 'SQLite', 'Vitest', 'Render'],
