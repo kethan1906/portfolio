@@ -6,10 +6,10 @@ export const profile = {
   summary: 'B.Tech in Data Science',
   /** The About section. The first paragraph is shown larger. */
   about: [
-    "I'm Srinikethan, from a B.Tech Data Science background, passionate about building intelligent systems and scalable software solutions.",
-    'I work at the intersection of backend engineering, machine learning, and AI, transforming ideas into practical applications. From designing robust data models and RESTful APIs to developing machine learning pipelines and intuitive user interfaces, I enjoy engineering products end to end.',
-    "Currently, I'm diving deeper into AI Engineering and Agentic AI, exploring how intelligent, autonomous systems can reason, adapt, collaborate, and solve complex real-world problems.",
-    "I believe great engineering goes beyond making things work — it's about building systems that are scalable, reliable, and designed to make an impact.",
+    "I'm Srinikethan, with a B.Tech background in Data Science. I build backend systems and machine learning applications, and I like taking an idea all the way to something people can open and use.",
+    'My recent projects are FraudLens, which flags suspicious payments and explains why, TrafficIQ, which predicts travel times to find the fastest route, and EduPilot AI, which answers questions about research papers and shows its sources. All three are live, so you can try them.',
+    "I'm now going deeper into AI engineering and agentic AI: systems that can reason, use tools and work through a problem step by step.",
+    'I care about software that is tested, reliable and easy to explain.',
   ],
   links: {
     github: 'https://github.com/kethan1906',
