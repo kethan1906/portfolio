@@ -45,7 +45,7 @@ export const projects: Project[] = [
       'Training and testing on real payment data',
     ],
     repo: 'https://github.com/kethan1906/FraudLens',
-    live: { url: 'https://fraudlens-kethan-4r2y.onrender.com', note: WAKE },
+    live: { url: 'https://fraudlens-app-z5t9.onrender.com', note: WAKE },
     shots: [shot('fraudlens', 'dashboard', 'Dashboard with sample data'), shot('fraudlens', 'high-risk-transactions', 'High-risk transactions with separate rule and model scores'), shot('fraudlens', 'compliance-report', 'Compliance report'), shot('fraudlens', 'csv-import', 'CSV import that skips duplicates')],
   },
   {
